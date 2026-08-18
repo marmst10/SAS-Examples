@@ -1,0 +1,89 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.baseball
+Observations:  71
+Variables:     24
+Label:         1986 MLB batting statistics
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----------------------
+  1  CRATBAT     Num      8          Career at bats
+  2  CRBB        Num      8          Career walks
+  3  CRHITS      Num      8          Career hits
+  4  CRHOME      Num      8          Career home runs
+  5  CRRBI       Num      8          Career RBI
+  6  CRRUNS      Num      8          Career runs
+  7  DIV        Char      8          League Division
+  8  DIVISION   Char      8          Division (E/W)
+  9  LEAGUE     Char      8          League (AL/NL)
+ 10  LOGSALARY   Num      8          Log of 1987 salary
+ 11  NAME       Char     20          Player name
+ 12  NASSTS      Num      8          Assists (1986)
+ 13  NATBAT      Num      8          Times at bat (1986)
+ 14  NBB         Num      8          Walks (1986)
+ 15  NERROR      Num      8          Errors (1986)
+ 16  NHITS       Num      8          Hits (1986)
+ 17  NHOME       Num      8          Home runs (1986)
+ 18  NOUTS       Num      8          Put outs (1986)
+ 19  NRBI        Num      8          Runs batted in (1986)
+ 20  NRUNS       Num      8          Runs scored (1986)
+ 21  POSITION   Char      8          
+ 22  SALARY      Num      8          1987 salary (thousands)
+ 23  TEAM       Char     12          Team name
+ 24  YRMAJOR     Num      8          Years in major leagues
+
+-------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable  Label         Upper Quartile
+ --------------------------------------
+ CRRBI     Career RBI       700.0000000
+ CRRUNS    Career runs      763.0000000
+ --------------------------------------
+
+
+VARIABLE        LABEL  UPPER_QUARTILE
+--------  -----------  --------------
+CRRBI     Career RBI              700
+CRRUNS    Career runs             763
+
+                           2x2 Contingiency Table for CrRbi and CrRuns above 75th Percentile
+
+                                                   The FREQ Procedure
+
+Table of Cat1 by Cat2
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Cat1 |       YES |        NO |      Total
+-----+-----------+-----------+-----------
+YES  |        22 |         6 |         28
+     |     30.99 |      8.45 |      39.44
+     |     78.57 |     21.43 |     100.00
+     |     88.00 |     13.04 |      39.44
+-----+-----------+-----------+-----------
+NO   |         3 |        40 |         43
+     |      4.23 |     56.34 |      60.56
+     |      6.98 |     93.02 |     100.00
+     |     12.00 |     86.96 |      60.56
+-----+-----------+-----------+-----------
+Total |        25 |        46 |         71
+
+                           2x2 Contingiency Table for CrRbi and CrRuns above 75th Percentile
+
+
+  Obs            Name  Team  nAtBat  nHits  nHome  nRuns  nRBI  nBB  yrMajor  crAtBat  crHits  crHome  crRuns  crRBI  crBB  League  Division  Position  nOuts  nAssts  nError  Salary  Div  logSalary  _NULL_
+-----  --------------  ----  ------  -----  -----  -----  ----  ---  -------  -------  ------  ------  ------  -----  ----  ------  --------  --------  -----  ------  ------  ------  ---  ---------  ------
+    1  Boggs, Wade                .      .      8      .     .    .        .        .       .       .       .      .     .                                  .       .       .       .               .
+    2  Mattingly, Don             .      .     31      .     .    .        .        .       .       .       .      .     .                                  .       .       .       .               .
+    3  Puckett, Kirby             .      .     31      .     .    .        .        .       .       .       .      .     .                                  .       .       .       .               .
+    4  Gwynn, Tony                .      .     14      .     .    .        .        .       .       .       .      .     .                                  .       .       .       .               .
+

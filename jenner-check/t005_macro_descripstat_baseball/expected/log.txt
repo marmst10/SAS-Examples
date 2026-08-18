@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library EXAM2 assigned path=..
+NOTE: PROC CONTENTS data=sashelp.baseball
+
+NOTE: PROC CONTENTS completed: 71 observations, 24 variables
+Don
+NOTE: DATA exam2.q1a
+
+
+NOTE: Read 2 rows from sashelp.baseball.
+NOTE: Wrote exam2.q1a (2 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Observations of sashelp.baseball Which Contain the Character String 'Don'.
+NOTE: PROC PRINT data=exam2.q1a
+
+NOTE: PROC PRINT completed: 2 observations printed, 24 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA tempsubset
+
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote tempsubset (0 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=tempsubset
+
+NOTE: Read 0 rows from tempsubset.
+NOTE: Wrote tempsort (0 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=tempsort
+
+NOTE: DATA exam2.global
+
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote exam2.global (11 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+11
+NOTE: PROC PRINT data=exam2.global
+
+NOTE: PROC PRINT completed: 11 observations printed, 2 variables

@@ -1,0 +1,93 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.baseball
+Observations:  71
+Variables:     24
+Label:         1986 MLB batting statistics
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----------------------
+  1  CRATBAT     Num      8          Career at bats
+  2  CRBB        Num      8          Career walks
+  3  CRHITS      Num      8          Career hits
+  4  CRHOME      Num      8          Career home runs
+  5  CRRBI       Num      8          Career RBI
+  6  CRRUNS      Num      8          Career runs
+  7  DIV        Char      8          League Division
+  8  DIVISION   Char      8          Division (E/W)
+  9  LEAGUE     Char      8          League (AL/NL)
+ 10  LOGSALARY   Num      8          Log of 1987 salary
+ 11  NAME       Char     20          Player name
+ 12  NASSTS      Num      8          Assists (1986)
+ 13  NATBAT      Num      8          Times at bat (1986)
+ 14  NBB         Num      8          Walks (1986)
+ 15  NERROR      Num      8          Errors (1986)
+ 16  NHITS       Num      8          Hits (1986)
+ 17  NHOME       Num      8          Home runs (1986)
+ 18  NOUTS       Num      8          Put outs (1986)
+ 19  NRBI        Num      8          Runs batted in (1986)
+ 20  NRUNS       Num      8          Runs scored (1986)
+ 21  POSITION   Char      8          
+ 22  SALARY      Num      8          1987 salary (thousands)
+ 23  TEAM       Char     12          Team name
+ 24  YRMAJOR     Num      8          Years in major leagues
+
+-------------------------------------------------------------------------------
+
+                       Observations of sashelp.baseball Which Contain the Character String 'Don'
+
+
+  Obs            Name      Team  nAtBat  nHits  nHome  nRuns  nRBI  nBB  yrMajor  crAtBat  crHits  crHome  crRuns  crRBI  crBB  League  Division  Position  nOuts  nAssts  nError  Salary  Div     logSalary
+-----  --------------  --------  ------  -----  -----  -----  ----  ---  -------  -------  ------  ------  ------  -----  ----  ------  --------  --------  -----  ------  ------  ------  ---  ------------
+    1  Mattingly, Don  New York     677    238     31    117   113   53        5     2223     737      93     349    401   171  AL      E         1B         1377     100       6    1975  AE   7.5883236773
+    2  Baylor, Don     Boston       585    139     31     93    94   62       17     7546    1982     315    1141   1179   727  AL      E         DH            0       0       0     950  AE   6.8564619846
+
+                           Parameter 'mean' of Variable 'nhits' in Dataset 'sashelp.baseball'
+
+                                                  The MEANS Procedure
+
+ Variable  Label                  Mean
+ -------------------------------------
+ NHITS     Hits (1986)     139.7042254
+ -------------------------------------
+
+                           Parameter 'sum' of Variable 'nhome' in Dataset 'sashelp.baseball'
+
+                                                  The MEANS Procedure
+
+ Variable  Label                         Sum
+ -------------------------------------------
+ NHOME     Home runs (1986)     1206.0000000
+ -------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable  Label                       Mean
+ ------------------------------------------
+ NHITS     Hits (1986)          139.7042254
+ NHOME     Home runs (1986)      16.9859155
+ ------------------------------------------
+
+                       Top 4 Players with most nRBI in Position 1B in the American League in 1986
+
+No observations in dataset.
+
+                                            Players whose nRBI was over 100
+
+  Obs             Name  nRBI
+    1  Mattingly, Don    113
+    2  Carter, Gary      105
+    3  Schmidt, Mike     119
+    4  Barfield, Jesse   108
+    5  Canseco, Jose     117
+    6  Winfield, Dave    104
+    7  Rice, Jim         110
+    8  Parker, Dave      116
+    9  Davis, Glenn      101
+   10  Bell, George      108
+   11  Buckner, Bill     102
+

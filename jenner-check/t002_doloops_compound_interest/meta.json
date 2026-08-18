@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_doloops_compound_interest",
+  "source_file": "Do Loops.sas",
+  "source_blob_sha": "4102439fd690bcce25f9ae95c30f70b350d3196f",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 7020 Homework 6 - nested DO loops accumulating compound interest (annual capital contributions with monthly compounding). Script logic is untouched; only the LIBNAME target was redirected from the student's local OneDrive path to the bundle directory ('.'), and four PROC PRINT calls were appended so the run has visible listing output (the original homework never printed the DO-loop results, only inspected them via the log)."
+}

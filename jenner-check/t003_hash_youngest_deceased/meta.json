@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hash_youngest_deceased",
+  "source_file": "Hash Objects.sas",
+  "source_blob_sha": "915f3e060f8efa79e1c788b8f5333982f7fd3d6f",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8020 Final Exam - subsets sashelp.heart (a Jenner-bundled sample table) to deceased participants, builds a risk-factor array comparison against macro-variable thresholds, then uses a DECLARE HASH / HITER pair (ordered descending, .last()/.prev() traversal) to find the youngest 5 deceased participants. No CSV/local data at all - only the LIBNAME target was redirected from the student's OneDrive path to the bundle directory."
+}

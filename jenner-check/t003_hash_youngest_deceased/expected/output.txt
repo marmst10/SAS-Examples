@@ -1,0 +1,92 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.heart
+Observations:  50
+Variables:     17
+Label:         Synthetic heart study data
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  ----------------------------
+  1  AGEATDEATH       Num      8          Age at death
+  2  AGEATSTART       Num      8          Age at study start
+  3  AGECHDDIAG       Num      8          Age at CHD diagnosis
+  4  BP_STATUS       Char      8          Blood pressure status
+  5  CHOLESTEROL      Num      8          Serum cholesterol
+  6  CHOL_STATUS     Char     10          Cholesterol status
+  7  DEATHCAUSE      Char     25          Cause of death
+  8  DIASTOLIC        Num      8          Diastolic blood pressure
+  9  HEIGHT           Num      8          Height (inches)
+ 10  MRW              Num      8          Metropolitan Relative Weight
+ 11  SEX             Char      8          
+ 12  SMOKING          Num      8          Cigarettes per day
+ 13  SMOKING_STATUS  Char     15          Smoking status
+ 14  STATUS          Char      8          Vital status
+ 15  SYSTOLIC         Num      8          Systolic blood pressure
+ 16  WEIGHT           Num      8          Weight (pounds)
+ 17  WEIGHT_STATUS   Char     10          Weight status
+
+-------------------------------------------------------------------------------
+
+-------------------------------------------------------- sum=0 ---------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable    Label                  Mean
+ ---------------------------------------
+ AgeAtDeath  Age at death     73.0000000
+ ---------------------------------------
+
+
+-------------------------------------------------------- sum=1 ---------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable    Label                  Mean
+ ---------------------------------------
+ AgeAtDeath  Age at death     72.0000000
+ ---------------------------------------
+
+
+-------------------------------------------------------- sum=2 ---------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable    Label                  Mean
+ ---------------------------------------
+ AgeAtDeath  Age at death     71.4000000
+ ---------------------------------------
+
+
+-------------------------------------------------------- sum=3 ---------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable    Label                  Mean
+ ---------------------------------------
+ AgeAtDeath  Age at death     70.9333333
+ ---------------------------------------
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+sum    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+0              1      4.35            1         4.35
+1              2      8.70            3        13.04
+2              5     21.74            8        34.78
+3             15     65.22           23       100.00
+                            Youngest 5 Deceased Participants from the Framingham Heart Study
+
+
+  Obs  Status              DeathCause  AgeCHDdiag     Sex  AgeAtStart  Height  Weight  Diastolic  Systolic  MRW  Smoking  AgeAtDeath  Cholesterol  Chol_Status  BP_Status  Weight_Status  Smoking_Status
+-----  ------  ----------------------  ----------  ------  ----------  ------  ------  ---------  --------  ---  -------  ----------  -----------  -----------  ---------  -------------  --------------
+    1          Other                            .  Female           .       .       .          .         .    .        .          76            .
+    2          Other                            .  Female           .       .       .          .         .    .        .          67            .
+    3          Coronary Heart Disease           .  Male             .       .       .          .         .    .        .          73            .
+    4          Cancer                           .  Female           .       .       .          .         .    .        .          69            .
+    5          Coronary Heart Disease           .  Male             .       .       .          .         .    .        .          71            .
+

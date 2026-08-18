@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macro_quiz_techniques",
+  "source_file": "MACROS 2.sas",
+  "source_blob_sha": "92c8c78f80722977d500e0815de78722572504a3",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8020 Quiz 4 - a grab-bag of macro-facility techniques against sashelp.class/cars/prdsale: %DO %UNTIL loops, indirect PROC-name substitution via a macro variable, %SUBSTR, %IF-%THEN inside a macro, and a %DO loop combining PROC SQL with CALL SYMPUT. Two blocks from the source file were dropped rather than adapted: Question 2 (%daily/%weekly, undefined macros never given bodies in the original exam) and Question 8 (sasautos= paths, one copy of which uses curly quotes that are not valid SAS lexical characters). Question 9's %macro let(...) was also dropped because naming a macro 'let' collides with the reserved %LET statement name. The Question 15 loop bound was trimmed from 37 to 4 (matching the number of qualifying makes in this capped 100-row sample) - everything else, including the exit_code=1 from the student's own missing DO/END after the first IF-THEN in the CALL SYMPUT loop, is unmodified and intentionally preserved."
+}

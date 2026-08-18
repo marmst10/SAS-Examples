@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-08-18T03:53:01.149447+00:00",
+  "_captured_run_id": "r_8b8240e221db4a4b8ce53fb6832c3d45",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA table1",
+    "NOTE: Processing inline DATALINES (2 lines)",
+    "NOTE: Read 2 rows from DATALINES.",
+    "NOTE: Wrote table1 (2 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [
+      "Apparent symbolic reference MAKE not resolved.",
+      "Apparent symbolic reference CV not resolved."
+    ],
+    "runtime_warnings": []
+  }
+}

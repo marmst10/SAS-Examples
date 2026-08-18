@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_arrays_top_baseball_stats",
+  "source_file": "MACRO VARIABLES.sas",
+  "source_blob_sha": "df46249ea44fb77f1e832d4222c64bb2033fab96",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8020 Homework 4 - uses sashelp.baseball (Jenner-bundled sample table) throughout. Builds parallel/temporary/categorical arrays keyed off macro-variable percentile thresholds, cross-tabulates the results with PROC FREQ (2x2 contingency table), then separately replicates a top-N-by-statistic query using DECLARE HASH / HITER instead of PROC SQL. Only the LIBNAME target was redirected from the student's OneDrive path to the bundle directory."
+}

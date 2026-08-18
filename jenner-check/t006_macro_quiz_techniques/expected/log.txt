@@ -1,0 +1,165 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA table1
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote table1 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+I is 1
+I is 2
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+Automatic Variables:
+SQLOBS 0
+SQLRC 0
+SYSADDRBITS 64
+SYSBUFFR 
+SYSCC 0
+SYSCMD 0
+SYSDATE 01JAN20
+SYSDATE9 01JAN2020
+SYSDAY Wednesday
+SYSDEVIC PNG
+SYSDSN WORK    TABLE1  
+SYSENCODING UTF-8
+SYSENV FORE
+SYSERR 0
+SYSERRORTEXT 
+SYSHOSTNAME localhost
+SYSINDEX 2
+SYSJOBID 3410
+SYSLAST WORK.TABLE1
+SYSMACRONAME 
+SYSNCPU 2
+SYSNOBS 2
+SYSPROCESSID 3410
+SYSPROCESSMODE SAS Batch Mode
+SYSPROCESSNAME Jenner
+SYSPROCNAME 
+SYSRC 0
+SYSSCP LIN X64
+SYSSCPL LINUX
+SYSSITE 0
+SYSSIZEOFLONG 8
+SYSSIZEOFPTR 8
+SYSSIZEOFUNICODE 4
+SYSSTARTID 
+SYSTCPIPHOSTNAME localhost
+SYSTIME 12:00
+SYSTIMEZONE UTC
+SYSTIMEZONEIDENT UTC
+SYSTIMEZONEOFFSET 0
+SYSUSERID unknown
+SYSVER 1.5
+SYSVLONG Jenner v1.5.54 (5882845624 x86_64-unknown-linux-gnu)
+SYSVLONG4 Jenner v1.5.54 (5882845624 x86_64-unknown-linux-gnu 20260818T024616Z)
+SYSWARNINGTEXT 
+User-defined Global Variables:
+I 3
+LOC Usa
+PROC means
+PROC1 "mean"
+REPORT_TITLE "Store's BMW Report"
+_LAST_ TABLE1
+NOTE: Option TITLE changed to "Store's BMW Report".
+NOTE: PROC PRINT data=sashelp.cars
+
+NOTE: PROC PRINT completed: 100 observations printed, 15 variables
+567
+NOTE: PROC PRINT data=sashelp.prdsale
+
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset percentile1 has 1 observations and 2 variables.
+NOTE: PROC PRINT data=percentile1
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: Option TITLE changed to Make and Model of Cars Whose City and Highway MPG are Greater than the 70th Percentile.
+NOTE: PROC PRINT data=sashelp.cars
+
+NOTE: PROC PRINT completed: 18 observations printed, 2 variables
+NOTE: DATA temp
+
+Make and Model of Cars Whose City and Highway MPG are Greater than the 70th Percentile
+n=11 make=Acura model=R248 4dr
+n=12 make=Acura model=R678 4dr
+n=13 make=Acura model=R718 4dr
+n=16 make=Acura model=T976 4dr
+n=27 make=Audi model=M199 4dr
+n=28 make=Audi model=M629 4dr
+n=31 make=Audi model=S457 4dr
+n=32 make=Audi model=S927 4dr
+n=40 make=BMW model=E792 4dr
+n=43 make=BMW model=K580 4dr
+n=44 make=BMW model=M395 Wagon
+n=46 make=BMW model=R408 4dr
+n=48 make=BMW model=R878 4dr
+n=53 make=Buick model=C273 4dr
+n=62 make=Buick model=M829 4dr
+n=71 make=Cadillac model=A224 4dr
+n=86 make=Cadillac model=T396 4dr
+n=87 make=Cadillac model=T826 4dr
+
+NOTE: Read 100 rows from sashelp.cars.
+NOTE: Wrote temp (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable I resolves to 1
+SYMBOLGEN:  Macro variable I resolves to 2
+SYMBOLGEN:  Macro variable I resolves to 3
+SYMBOLGEN:  Macro variable I resolves to 4
+NOTE: PROC SQL 
+
+NOTE: Table temp1 created.
+NOTE: PROC SQL statement used.
+&make &cv
+NOTE: DATA temp2
+
+
+NOTE: Read 24 rows from temp1.
+NOTE: Wrote temp2 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable MAKE resolves to Acura
+SYMBOLGEN:  Macro variable CV resolves to  8.944721958
+Acura  8.944721958
+NOTE: DATA temp2
+
+
+NOTE: Read 24 rows from temp1.
+NOTE: Wrote temp2 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable MAKE resolves to Audi
+SYMBOLGEN:  Macro variable CV resolves to  8.944721958
+Audi  8.944721958
+NOTE: DATA temp2
+
+
+NOTE: Read 24 rows from temp1.
+NOTE: Wrote temp2 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable MAKE resolves to BMW
+SYMBOLGEN:  Macro variable CV resolves to  8.944721958
+BMW  8.944721958
+WARNING: Apparent symbolic reference MAKE not resolved.
+WARNING: Apparent symbolic reference CV not resolved.
+NOTE: DATA temp2
+
+
+NOTE: Read 24 rows from temp1.
+NOTE: Wrote temp2 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

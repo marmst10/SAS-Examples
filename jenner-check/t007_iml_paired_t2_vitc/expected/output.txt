@@ -1,0 +1,60 @@
+Check whether mean=variance
+
+                                                  The MEANS Procedure
+
+ Variable  Label                                           Mean          Variance
+ --------------------------------------------------------------------------------
+ y1        patient 1st hospitialization             211.5882353     44040.6323529
+ x1        control 1st hospitialization             117.7647059      5585.1911765
+ y2        patient survival from untreatability     181.2941176     46836.4705882
+ x2        control survival from untreatability      31.3529412       217.9926471
+ --------------------------------------------------------------------------------
+
+Check whether mean=variance
+
+Results for the paired Comparison data on vitC
+Sample Size =                     
+      17
+Sample means =                    
+-93.82353
+-149.9412
+Sample Covariance =               
+ 55818.154 48820.489
+ 48820.489 47110.559
+Hotellings T^2 =                  
+20.441128
+(nd-1)*p/(nd-p) * F_p,n-p(.05) =  
+7.8556167
+(nd-p)/((nd-1)*p) T^2 =           
+9.5817786
+p-value for (nd-p)/((nd-1)*p) T^2=
+0.0020843
+
+0.0117803
+-0.015391
+
+100478.6
+2450.1169
+  0.7378  -0.675
+   0.675  0.7378
+
+Points of Confidence Region:
+65.155966
+-4.493685
+-252.803
+-295.3887
+-116.5359
+-125.1157
+-71.11114
+-174.7667
+
+215.47495
+33.647546
+42.454836
+
+Simultaneous T2 Intervals:        
+-254.4264
+-297.4863
+66.779384
+-2.39607
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_manova_fish",
+  "source_file": "MANOVA.sas",
+  "source_blob_sha": "05d24c261b174028470d5a150a1726580ee12c1c",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8230 Homework 2.3 (Applied Multivariate Data Analysis) - MANOVA comparison of three fish-cooking methods on four judge-rated variables (aroma, flavor, texture, moisture). Fully self-contained: data is inline DATALINES from the original assignment, no external files or LIBNAME needed. Byte-identical to the repo's MANOVA.sas. Exercises PROC MEANS, PROC GLM with CONTRAST/MANOVA/LSMEANS, and PROC ANOVA with TUKEY means comparisons."
+}
