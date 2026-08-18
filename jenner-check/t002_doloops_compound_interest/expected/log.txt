@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HW6 assigned path=..
+NOTE: DATA hw6.test
+
+
+NOTE: Wrote hw6.test (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hw6.test2
+
+
+NOTE: Wrote hw6.test2 (14 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hw6.test3
+
+
+NOTE: Wrote hw6.test3 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hw6.test4
+
+
+NOTE: Wrote hw6.test4 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=hw6.test
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC PRINT data=hw6.test2
+
+NOTE: PROC PRINT completed: 14 observations printed, 2 variables
+NOTE: PROC PRINT data=hw6.test3
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC PRINT data=hw6.test4
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables

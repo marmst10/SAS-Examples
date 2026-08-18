@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_descripstat_baseball",
+  "source_file": "MACROS 3.sas",
+  "source_blob_sha": "81c1c4f27ad16040c08182fc2adf91a5ed04164d",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8020 Exam 2 - defines and invokes three parameterized macros (%descripstat, %baseballmean, %best) against sashelp.baseball, plus %IF-%THEN-%ELSE global conditional logic driven by a CALL SYMPUT accumulator. Only the LIBNAME target was redirected to the bundle directory, and the WHERE clause in the first query was given explicit quotes around the resolved macro variable (`upcase(\"&namesearch\")`) so it evaluates as the string comparison the exercise describes rather than an unquoted bareword token; no other logic was changed."
+}

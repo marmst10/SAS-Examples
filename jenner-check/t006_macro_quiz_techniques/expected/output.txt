@@ -1,0 +1,254 @@
+                                                  The MEANS Procedure
+
+ Variable  Label                   N           Mean        Std Dev        Minimum         Maximum
+ ------------------------------------------------------------------------------------------------
+ AGE       Age in years           19     13.1578947      1.5004873     11.0000000      16.0000000
+ HEIGHT    Height in inches       19     61.3210526      5.0685938     52.5000000      70.5000000
+ WEIGHT    Weight in pounds       19     97.2105263     23.3947500     58.0000000     145.0000000
+ ------------------------------------------------------------------------------------------------
+
+                                                  "Store's BMW Report"
+
+
+  Obs       MAKE        MODEL    TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH
+-----  ---------  -----------  ------  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------
+    1  Acura      A334 4dr     Sedan   Asia    Rear        24620    21911         2.6          6         227        21           26    3545        102     178
+    2  Acura      A764 4dr     Sedan   Asia    Front       23010    20478         2.9          6         231        21           33    3275        109     193
+    3  Acura      A804 4dr     Sedan   Asia    Front       32010    28488         2.8          6         223        22           27    2735        102     174
+    4  Acura      E162 4dr     Sedan   Asia    Front       20645    18993         2.5          6         196        20           31    3470        104     174
+    5  Acura      E592 4dr     Sedan   Asia    Front       26255    24154         2.9          6         200        20           30    3195        111     190
+    6  Acura      G643 2dr     Sports  Asia    All         48970    43093         3.6          8         334        16           23    3410        100     175
+    7  Acura      G839 SUV     SUV     Asia    Front       41670    37086         4.2          8         309        12           22    5260        111     175
+    8  Acura      K420 4dr     Sedan   Asia    Rear        29500    26550         2.9          6         169        18           27    3585        101     186
+    9  Acura      K890 4dr     Sedan   Asia    Front       23890    21501         2.5          6         165        19           28    2770        105     183
+   10  Acura      M471 2dr     Sports  Asia    Rear        49000    44590         3.6          8         318        15           28    3835        102     184
+   11  Acura      R248 4dr     Sedan   Asia    All         25525    22462         2.8          6         164        25           33    3505        103     195
+   12  Acura      R678 4dr     Sedan   Asia    Front       31135    27398         3.2          8         168        24           32    3235        110     198
+   13  Acura      R718 4dr     Sedan   Asia    Front       27135    23878         2.5          6         160        25           33    3780        103     180
+   14  Acura      S925 SUV     SUV     Asia    All         32550    29295         4.5          8         201        17           23    3930        110     196
+   15  Acura      T506 4dr     Sedan   Asia    Front       21375    19451         2.6          6         232        23           29    3160        100     181
+   16  Acura      T976 4dr     Sedan   Asia    Front       28770    26180         2.8          6         228        23           30    2810        105     192
+   17  Acura      V321 Wagon   Wagon   Asia    Front       25180    22913           3          6         173        23           27    3210        100     177
+   18  Acura      V557 2dr     Sports  Asia    Rear        43880    40369         3.9          8         326        19           21    3615        101     167
+   19  Audi       A962 SUV     SUV     Europe  All         43665    40171         4.2          8         264        13           17    5245        105     178
+   20  Audi       C113 4dr     Sedan   Europe  All         20670    18189         2.6          6         161        19           32    3570        108     185
+   21  Audi       C543 4dr     Sedan   Europe  Front       26275    23122         2.9          6         165        19           31    3300        103     189
+   22  Audi       E358 Wagon   Wagon   Europe  Front       28295    24899         2.7          6         218        19           29    2830        107     185
+   23  Audi       E594 2dr     Sports  Europe  Rear        38995    34705         3.7          8         348        15           23    3675         96     187
+   24  Audi       G371 4dr     Sedan   Europe  Front       29520    26863         2.9          6         229        18           28    3685        105     197
+   25  Audi       G801 4dr     Sedan   Europe  Front       22130    20138         2.7          6         233        25           27    2950        104     175
+   26  Audi       G841 4dr     Sedan   Europe  Front       23910    21758         2.5          6         225        18           29    2875        109     182
+   27  Audi       M199 4dr     Sedan   Europe  Rear        25550    22739         2.9          6         198        24           33    3610        107     194
+   28  Audi       M629 4dr     Sedan   Europe  Front       31155    27727         2.7          6         202        24           32    3335        106     197
+   29  Audi       R680 2dr     Sports  Europe  Rear        56875    51187         3.4          8         356        20           25    3470         95     169
+   30  Audi       R876 SUV     SUV     Europe  All         34790    31658         3.9          8         281        16           24    4985        106     195
+   31  Audi       S457 4dr     Sedan   Europe  Front       21400    19688         2.6          6         197        22           30    3260        104     180
+   32  Audi       S927 4dr     Sedan   Europe  Front       28790    26486         2.8          6         193        23           30    2910        109     191
+   33  Audi       V285 4dr     Sedan   Europe  Rear        24640    22176         2.6          6         166        21           27    3645        106     177
+   34  Audi       V715 4dr     Sedan   Europe  Front       23035    20731           3          6         170        21           26    3375        105     192
+   35  Audi       V755 4dr     Sedan   Europe  Front       32035    28831         2.2          6         162        21           28    2835        110     174
+   36  BMW        A494 4dr     Sedan   Europe  Front       26300    23407         2.4          6         199        19           32    3400        111     188
+   37  BMW        A964 4dr     Sedan   Europe  Rear        20690    18414         2.6          6         195        19           33    3050        100     185
+   38  BMW        E322 4dr     Sedan   Europe  Front       29545    27181         2.3          6         168        25           29    3785        101     197
+   39  BMW        E752 4dr     Sedan   Europe  All         22150    20378         2.7          6         172        25           28    3515        108     174
+   40  BMW        E792 4dr     Sedan   Europe  Front       23935    22020         2.6          6         190        25           30    2975        102     181
+   41  BMW        G999 SUV     SUV     Europe  Front       35570    31657           4          8         236        17           20    5030        108     197
+   42  BMW        K150 4dr     Sedan   Europe  Rear        19785    17806         2.3          6         163        24           26    3710        103     193
+   43  BMW        K580 4dr     Sedan   Europe  Front       31180    28062         2.7          6         167        23           33    3435        110     182
+   44  BMW        M395 Wagon   Wagon   Europe  All         26195    23575         3.1          6         168        24           31    3585        110     179
+   45  BMW        M631 2dr     Sports  Europe  Rear        46895    42674         3.4          8         235        20           25    3735         99     168
+   46  BMW        R408 4dr     Sedan   Europe  Front       21420    18849         2.7          6         231        22           30    2740        100     179
+   47  BMW        R838 4dr     Sedan   Europe  Rear        27030    23786         2.4          6         234        21           29    3090        107     182
+   48  BMW        R878 4dr     Sedan   Europe  All         28815    25357         2.3          6         227        22           31    3010        101     176
+   49  BMW        T236 4dr     Sedan   Europe  Front       24665    22445         2.6          6         226        20           27    3745        102     176
+   50  BMW        T666 4dr     Sedan   Europe  Front       30275    27550         2.4          6         230        20           27    3475        109     191
+   51  BMW        V717 2dr     Sports  Europe  Rear        41775    38433         3.7          8         227        16           27    3530         98     177
+   52  BMW        V913 SUV     SUV     Europe  All         44690    39327         3.7          8         253        13           18    4765        109     177
+   53  Buick      C273 4dr     Sedan   USA     Front       29565    26017         2.4          6         228        24           30    2800        105     196
+   54  Buick      C703 4dr     Sedan   USA     Rear        22175    19514         2.8          6         231        24           29    3615        100     173
+   55  Buick      E518 Wagon   Wagon   USA     All         24975    21978         2.5          6         182        17           27    3370        104     181
+   56  Buick      E754 2dr     Sports  USA     Rear        49675    44210         3.5          8         265        20           22    3590        105     171
+   57  Buick      E950 SUV     SUV     USA     All         36590    32931           4          8         191        17           20    4550        104     197
+   58  Buick      G101 4dr     Sedan   USA     Front       19810    18027         2.3          6         197        23           27    3190        107     192
+   59  Buick      G531 4dr     Sedan   USA     Front       31200    28392         2.7          6         200        23           26    3535        102     182
+   60  Buick      M359 4dr     Sedan   USA     Front       21445    19086         2.7          6         196        21           31    2840        104     178
+   61  Buick      M789 4dr     Sedan   USA     Rear        27050    24074         2.5          6         199        21           30    3650        111     194
+   62  Buick      M829 4dr     Sedan   USA     Rear        28835    25663         2.3          6         192        22           32    3110        109     175
+   63  Buick      R136 SUV     SUV     USA     All         27470    24997         3.7          8         208        13           22    4815        115     179
+   64  Buick      S187 4dr     Sedan   USA     Front       24690    22714         2.1          6         165        20           28    2765        106     187
+   65  Buick      S617 4dr     Sedan   USA     All         30295    27871         2.4          6         168        19           27    3575        101     190
+   66  Buick      T432 Wagon   Wagon   USA     Front       24095    22167         2.8          6         210        20           26    3455        105     187
+   67  Buick      T668 2dr     Sports  USA     All         54795    48219         3.2          8         257        16           28    3795         94     188
+   68  Buick      V445 4dr     Sedan   USA     Front       26325    23692         2.4          6         164        18           32    2880        103     173
+   69  Buick      V875 4dr     Sedan   USA     Front       31930    28737         2.8          6         167        18           31    3225        103     176
+   70  Buick      V915 4dr     Sedan   USA     Rear        27930    25137           2          6         160        18           33    3150        108     184
+   71  Cadillac   A224 4dr     Sedan   USA     Front       29590    26335         2.4          6         192        24           30    2905        109     195
+   72  Cadillac   A654 4dr     Sedan   USA     Rear        22195    19753         2.2          6         196        24           29    3715        108     184
+   73  Cadillac   C469 Wagon   Wagon   USA     Front       22000    19580         2.6          6         164        24           28    3075        108     181
+   74  Cadillac   C705 2dr     Sports  USA     Rear        39700    35730         3.5          8         279        20           22    2755         97     170
+   75  Cadillac   E482 4dr     Sedan   USA     All         25440    23404         2.2          6         165        22           26    3640        110     181
+   76  Cadillac   E912 4dr     Sedan   USA     Front       23830    21923         2.5          6         169        22           26    3365        106     184
+   77  Cadillac   E952 4dr     Sedan   USA     Front       19830    18243         2.4          6         162        22           27    3290        111     178
+   78  Cadillac   G259 SUV     SUV     USA     Front       29465    26223         3.8          8         254        14           17    4865        105     182
+   79  Cadillac   K310 4dr     Sedan   USA     Front       21465    19318         2.1          6         229        21           32    2940        100     177
+   80  Cadillac   K740 4dr     Sedan   USA     Front       27075    24367         2.5          6         233        20           31    3750        108     193
+   81  Cadillac   M555 Wagon   Wagon   USA     Front       22875    20587         2.9          6         224        21           29    2990        107     189
+   82  Cadillac   M791 2dr     Sports  USA     Rear        44795    40763         3.2          8         287        17           23    3650         96     179
+   83  Cadillac   M987 SUV     SUV     USA     Front       28495    26215         3.8          8         288        13           22    4335        107     178
+   84  Cadillac   R138 4dr     Sedan   USA     Front       24710    21744         2.1          6         225        19           29    2865        110     186
+   85  Cadillac   R568 4dr     Sedan   USA     Rear        30320    26681         2.5          6         228        19           28    3675        109     189
+   86  Cadillac   T396 4dr     Sedan   USA     Front       26345    23973         2.4          6         197        25           33    2980        111     198
+   87  Cadillac   T826 4dr     Sedan   USA     Front       31955    29079         2.2          6         201        25           32    3330        107     175
+   88  Cadillac   T866 4dr     Sedan   USA     Front       27955    25439         2.1          6         194        18           26    3250        100     183
+   89  Cadillac   V173 SUV     SUV     USA     All         38585    33954         3.5          8         271        18           24    4600        106     173
+   90  Chevrolet  A248 Pickup  Truck   USA     All         31770    27957         4.8         12         214        15           17    4575        124     221
+   91  Chevrolet  C433 4dr     Sedan   USA     Rear        25465    22409         2.2          6         199        21           27    3120        102     180
+   92  Chevrolet  C863 4dr     Sedan   USA     Front       23855    20992         2.6          6         203        21           26    3465        110     195
+   93  Chevrolet  C903 4dr     Sedan   USA     Front       19855    17472         3.2          8         195        22           28    3390        107     177
+   94  Chevrolet  E210 SUV     SUV     USA     All         30490    27441         3.8          8         243        14           18    4385        113     181
+   95  Chevrolet  E556 Pickup  Truck   USA     All         30485    27741         4.2          8         271        12           23    3990        130     208
+   96  Chevrolet  G261 4dr     Sedan   USA     Front       21490    19555         2.2          6         194        20           32    3040        104     189
+   97  Chevrolet  G691 4dr     Sedan   USA     Front       27100    24661         1.9          4         198        20           31    2770        100     192
+   98  Chevrolet  K506 Wagon   Wagon   USA     All         25115    22854         2.3          6         206        20           30    3830         99     188
+   99  Chevrolet  K742 2dr     Sports  USA     Rear        34815    32029         3.3          8         317        16           24    2820        104     178
+  100  Chevrolet  M519 4dr     Sedan   USA     Rear        30340    27002         1.9          4         167        18           29    3775        101     189
+
+                                                  "Store's BMW Report"
+
+
+  Obs  COUNTRY  REGION  PRODUCT  YEAR  QUARTER  MONTH  PREDICT  ACTUAL
+-----  -------  ------  -------  ----  -------  -----  -------  ------
+    1  CANADA   EAST    BED      1993        1  Jan        436     448
+    2  CANADA   EAST    BED      1993        1  Feb        437     416
+    3  CANADA   EAST    BED      1993        1  Mar        438     474
+    4  CANADA   EAST    BED      1993        2  Apr        464     457
+    5  CANADA   EAST    BED      1993        2  May        445     405
+    6  CANADA   EAST    BED      1993        2  Jun        446     463
+    7  CANADA   EAST    BED      1993        3  Jul        472     446
+    8  CANADA   EAST    BED      1993        3  Aug        473     504
+    9  CANADA   EAST    BED      1993        3  Sep        454     452
+   10  CANADA   EAST    BED      1993        4  Oct        480     435
+   11  CANADA   EAST    BED      1993        4  Nov        481     493
+   12  CANADA   EAST    BED      1993        4  Dec        482     461
+   13  CANADA   EAST    BED      1994        1  Jan        493     519
+   14  CANADA   EAST    BED      1994        1  Feb        494     487
+   15  CANADA   EAST    BED      1994        1  Mar        495     455
+   16  CANADA   EAST    BED      1994        2  Apr        521     528
+   17  CANADA   EAST    BED      1994        2  May        502     476
+   18  CANADA   EAST    BED      1994        2  Jun        503     534
+   19  CANADA   EAST    BED      1994        3  Jul        529     517
+   20  CANADA   EAST    BED      1994        3  Aug        530     485
+   21  CANADA   EAST    BED      1994        3  Sep        511     523
+   22  CANADA   EAST    BED      1994        4  Oct        537     506
+   23  CANADA   EAST    BED      1994        4  Nov        538     564
+   24  CANADA   EAST    BED      1994        4  Dec        539     532
+   25  CANADA   EAST    BED      1995        1  Jan        510     550
+   26  CANADA   EAST    BED      1995        1  Feb        491     498
+   27  CANADA   EAST    BED      1995        1  Mar        492     466
+   28  CANADA   EAST    BED      1995        2  Apr        518     539
+   29  CANADA   EAST    BED      1995        2  May        519     507
+   30  CANADA   EAST    BED      1995        2  Jun        560     515
+   31  CANADA   EAST    BED      1995        3  Jul        586     588
+   32  CANADA   EAST    BED      1995        3  Aug        587     556
+   33  CANADA   EAST    BED      1995        3  Sep        588     614
+   34  CANADA   EAST    BED      1995        4  Oct        594     577
+   35  CANADA   EAST    BED      1995        4  Nov        595     635
+   36  CANADA   EAST    BED      1995        4  Dec        596     603
+   37  CANADA   EAST    BED      1996        1  Jan        567     531
+   38  CANADA   EAST    BED      1996        1  Feb        548     569
+   39  CANADA   EAST    BED      1996        1  Mar        549     537
+   40  CANADA   EAST    BED      1996        2  Apr        575     610
+   41  CANADA   EAST    BED      1996        2  May        576     578
+   42  CANADA   EAST    BED      1996        2  Jun        557     526
+   43  CANADA   EAST    BED      1996        3  Jul        583     599
+   44  CANADA   EAST    BED      1996        3  Aug        584     567
+   45  CANADA   EAST    BED      1996        3  Sep        585     625
+   46  CANADA   EAST    BED      1996        4  Oct        611     608
+   47  CANADA   EAST    BED      1996        4  Nov        652     616
+   48  CANADA   EAST    BED      1996        4  Dec        653     674
+   49  CANADA   EAST    CHAIR    1993        1  Jan        539     517
+   50  CANADA   EAST    CHAIR    1993        1  Feb        540     575
+   51  CANADA   EAST    CHAIR    1993        1  Mar        521     523
+   52  CANADA   EAST    CHAIR    1993        2  Apr        547     506
+   53  CANADA   EAST    CHAIR    1993        2  May        548     564
+   54  CANADA   EAST    CHAIR    1993        2  Jun        549     532
+   55  CANADA   EAST    CHAIR    1993        3  Jul        555     595
+   56  CANADA   EAST    CHAIR    1993        3  Aug        556     553
+   57  CANADA   EAST    CHAIR    1993        3  Sep        557     521
+   58  CANADA   EAST    CHAIR    1993        4  Oct        583     604
+   59  CANADA   EAST    CHAIR    1993        4  Nov        624     602
+   60  CANADA   EAST    CHAIR    1993        4  Dec        565     600
+   61  CANADA   EAST    CHAIR    1994        1  Jan        536     538
+   62  CANADA   EAST    CHAIR    1994        1  Feb        537     496
+   63  CANADA   EAST    CHAIR    1994        1  Mar        578     594
+   64  CANADA   EAST    CHAIR    1994        2  Apr        604     587
+   65  CANADA   EAST    CHAIR    1994        2  May        605     635
+   66  CANADA   EAST    CHAIR    1994        2  Jun        606     603
+   67  CANADA   EAST    CHAIR    1994        3  Jul        612     576
+   68  CANADA   EAST    CHAIR    1994        3  Aug        613     624
+   69  CANADA   EAST    CHAIR    1994        3  Sep        614     592
+   70  CANADA   EAST    CHAIR    1994        4  Oct        640     675
+   71  CANADA   EAST    CHAIR    1994        4  Nov        641     633
+   72  CANADA   EAST    CHAIR    1994        4  Dec        622     581
+   73  CANADA   EAST    CHAIR    1995        1  Jan        593     609
+   74  CANADA   EAST    CHAIR    1995        1  Feb        594     567
+   75  CANADA   EAST    CHAIR    1995        1  Mar        595     625
+   76  CANADA   EAST    CHAIR    1995        2  Apr        661     658
+   77  CANADA   EAST    CHAIR    1995        2  May        662     706
+   78  CANADA   EAST    CHAIR    1995        2  Jun        663     674
+   79  CANADA   EAST    CHAIR    1995        3  Jul        689     667
+   80  CANADA   EAST    CHAIR    1995        3  Aug        670     695
+   81  CANADA   EAST    CHAIR    1995        3  Sep        671     663
+   82  CANADA   EAST    CHAIR    1995        4  Oct        697     656
+   83  CANADA   EAST    CHAIR    1995        4  Nov        698     704
+   84  CANADA   EAST    CHAIR    1995        4  Dec        679     652
+   85  CANADA   EAST    CHAIR    1996        1  Jan        650     680
+   86  CANADA   EAST    CHAIR    1996        1  Feb        651     638
+   87  CANADA   EAST    CHAIR    1996        1  Mar        652     696
+   88  CANADA   EAST    CHAIR    1996        2  Apr        658     669
+   89  CANADA   EAST    CHAIR    1996        2  May        659     627
+   90  CANADA   EAST    CHAIR    1996        2  Jun        660     685
+   91  CANADA   EAST    CHAIR    1996        3  Jul        686     678
+   92  CANADA   EAST    CHAIR    1996        3  Aug        687     726
+   93  CANADA   EAST    CHAIR    1996        3  Sep        728     734
+   94  CANADA   EAST    CHAIR    1996        4  Oct        754     727
+   95  CANADA   EAST    CHAIR    1996        4  Nov        755     775
+   96  CANADA   EAST    CHAIR    1996        4  Dec        756     743
+   97  CANADA   EAST    DESK     1993        1  Jan        622     666
+   98  CANADA   EAST    DESK     1993        1  Feb        623     624
+   99  CANADA   EAST    DESK     1993        1  Mar        624     592
+  100  CANADA   EAST    DESK     1993        2  Apr        650     675
+
+                                                  "Store's BMW Report"
+
+
+  Obs  PH70  PC70
+-----  ----  ----
+    1    30    22
+
+                 Make and Model of Cars Whose City and Highway MPG are Greater than the 70th Percentile
+
+
+  Obs      MAKE       MODEL
+-----  --------  ----------
+   11  Acura     R248 4dr
+   12  Acura     R678 4dr
+   13  Acura     R718 4dr
+   16  Acura     T976 4dr
+   27  Audi      M199 4dr
+   28  Audi      M629 4dr
+   31  Audi      S457 4dr
+   32  Audi      S927 4dr
+   40  BMW       E792 4dr
+   43  BMW       K580 4dr
+   44  BMW       M395 Wagon
+   46  BMW       R408 4dr
+   48  BMW       R878 4dr
+   53  Buick     C273 4dr
+   62  Buick     M829 4dr
+   71  Cadillac  A224 4dr
+   86  Cadillac  T396 4dr
+   87  Cadillac  T826 4dr
+
+                 Make and Model of Cars Whose City and Highway MPG are Greater than the 70th Percentile
+

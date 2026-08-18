@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_iml_paired_t2_vitc",
+  "source_file": "Multivariate Analysis.sas",
+  "source_blob_sha": "0fecc10d35992666d2df9abc5851b30fc4d339ef",
+  "source_commit": "5bbe62079fe8314fd70e0436d0ee41ea6acaf814",
+  "notes": "STAT 8230 Homework 2.1 - paired Hotelling's T-squared comparison on Cameron & Pauling's (1978) bronchus-cancer ascorbate data. Fully self-contained: the vitC dataset is inline DATALINES from the original assignment, no external files or LIBNAME needed. Defines a reusable PROC IML module (samplestats) and computes T2/F/p-value plus a confidence-region eigendecomposition and simultaneous intervals. One trailing block was dropped: the source file's final Bonferroni-intervals section references S, n and xbar as if they were still in scope from inside the samplestats module, but PROC IML module parameters are local to the module (matches documented IML MODULE scoping) - referencing them in open code is the student's own scoping mistake, confirmed by testing that block and getting 'Runtime error: Undefined variable: S', not a Jenner defect. Everything else is unmodified."
+}
